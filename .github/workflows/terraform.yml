@@ -1,5 +1,5 @@
 
-name: 'Terraform1'
+name: 'Terraform'
 
 on:
   push:
@@ -31,7 +31,7 @@ jobs:
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
-          role-to-assume: ${{ secret.AWS_ROLE }}
+          role-to-assume: ${{ secrets.AWS_ROLE }}
           aws-region: us-east-1
         
       # Initialize Terraform
